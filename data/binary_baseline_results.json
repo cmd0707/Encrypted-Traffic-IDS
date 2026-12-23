@@ -1,0 +1,237 @@
+{
+  "data_path": "data/ALLFLOWMETER_HIKARI2021.csv",
+  "model_path": "models/baseline_binary_mlp.pt",
+  "evaluation_mode": "pytorch_mlp_class_weighted_bce_no_smoteenn",
+  "keras_evaluation": "skipped_missing_tensorflow_keras_in_ids_env",
+  "python": "3.10.22",
+  "torch": "2.5.1+cu121",
+  "device": "cuda",
+  "sklearn": "1.7.2",
+  "imblearn": "0.14.2",
+  "cleaned_shape": [
+    524751,
+    83
+  ],
+  "benign": 487223,
+  "attack": 37528,
+  "optimal_k": 30,
+  "k_cv_accuracy": {
+    "20": 0.8041890344182289,
+    "25": 0.8052485845667755,
+    "30": 0.8059975112005503,
+    "35": 0.8059270015683628,
+    "40": 0.8053724528395372,
+    "50": 0.805271452555593
+  },
+  "selected_features": [
+    "responp",
+    "fwd_pkts_per_sec",
+    "bwd_pkts_per_sec",
+    "flow_pkts_per_sec",
+    "down_up_ratio",
+    "fwd_header_size_min",
+    "fwd_header_size_max",
+    "bwd_header_size_min",
+    "bwd_header_size_max",
+    "flow_FIN_flag_count",
+    "flow_SYN_flag_count",
+    "flow_RST_flag_count",
+    "fwd_pkts_payload.min",
+    "fwd_pkts_payload.max",
+    "fwd_pkts_payload.avg",
+    "fwd_pkts_payload.std",
+    "bwd_pkts_payload.min",
+    "bwd_pkts_payload.max",
+    "bwd_pkts_payload.avg",
+    "bwd_pkts_payload.std",
+    "flow_pkts_payload.min",
+    "flow_pkts_payload.max",
+    "flow_pkts_payload.avg",
+    "flow_pkts_payload.std",
+    "bwd_subflow_pkts",
+    "fwd_subflow_bytes",
+    "bwd_bulk_rate",
+    "fwd_init_window_size",
+    "bwd_init_window_size",
+    "fwd_last_window_size"
+  ],
+  "train_benign": 389778,
+  "train_attack": 30022,
+  "fit_benign": 311822,
+  "fit_attack": 24018,
+  "val_benign": 77956,
+  "val_attack": 6004,
+  "test_benign": 97445,
+  "test_attack": 7506,
+  "accuracy": 0.852188164000343,
+  "recall_macro": 0.9193560532899898,
+  "f1_macro": 0.7023803246173712,
+  "attack_recall": 0.9977351452171596,
+  "attack_f1": 0.4912269194188449,
+  "confusion_matrix": [
+    [
+      81949,
+      15496
+    ],
+    [
+      17,
+      7489
+    ]
+  ],
+  "best_epoch": 30,
+  "training_history": [
+    {
+      "epoch": 1,
+      "loss": 0.9060729146003723,
+      "val_loss": 0.7127019166946411
+    },
+    {
+      "epoch": 2,
+      "loss": 0.6255238056182861,
+      "val_loss": 0.5378808975219727
+    },
+    {
+      "epoch": 3,
+      "loss": 0.5274560451507568,
+      "val_loss": 0.48969346284866333
+    },
+    {
+      "epoch": 4,
+      "loss": 0.4896225035190582,
+      "val_loss": 0.4697161018848419
+    },
+    {
+      "epoch": 5,
+      "loss": 0.47124356031417847,
+      "val_loss": 0.4537844955921173
+    },
+    {
+      "epoch": 6,
+      "loss": 0.4618089497089386,
+      "val_loss": 0.4469764530658722
+    },
+    {
+      "epoch": 7,
+      "loss": 0.4560561180114746,
+      "val_loss": 0.4420091509819031
+    },
+    {
+      "epoch": 8,
+      "loss": 0.4520975649356842,
+      "val_loss": 0.4380638897418976
+    },
+    {
+      "epoch": 9,
+      "loss": 0.44888412952423096,
+      "val_loss": 0.43645647168159485
+    },
+    {
+      "epoch": 10,
+      "loss": 0.44616496562957764,
+      "val_loss": 0.4350283443927765
+    },
+    {
+      "epoch": 11,
+      "loss": 0.443345308303833,
+      "val_loss": 0.4335550367832184
+    },
+    {
+      "epoch": 12,
+      "loss": 0.4423326849937439,
+      "val_loss": 0.4344607889652252
+    },
+    {
+      "epoch": 13,
+      "loss": 0.44068413972854614,
+      "val_loss": 0.4313468635082245
+    },
+    {
+      "epoch": 14,
+      "loss": 0.4401608109474182,
+      "val_loss": 0.42960137128829956
+    },
+    {
+      "epoch": 15,
+      "loss": 0.4387205243110657,
+      "val_loss": 0.42847657203674316
+    },
+    {
+      "epoch": 16,
+      "loss": 0.43729954957962036,
+      "val_loss": 0.42739367485046387
+    },
+    {
+      "epoch": 17,
+      "loss": 0.43568840622901917,
+      "val_loss": 0.42958521842956543
+    },
+    {
+      "epoch": 18,
+      "loss": 0.43523794412612915,
+      "val_loss": 0.4262431561946869
+    },
+    {
+      "epoch": 19,
+      "loss": 0.43577438592910767,
+      "val_loss": 0.4259378910064697
+    },
+    {
+      "epoch": 20,
+      "loss": 0.43519556522369385,
+      "val_loss": 0.425047367811203
+    },
+    {
+      "epoch": 21,
+      "loss": 0.43377217650413513,
+      "val_loss": 0.42538467049598694
+    },
+    {
+      "epoch": 22,
+      "loss": 0.43370190262794495,
+      "val_loss": 0.42543908953666687
+    },
+    {
+      "epoch": 23,
+      "loss": 0.43317803740501404,
+      "val_loss": 0.42798081040382385
+    },
+    {
+      "epoch": 24,
+      "loss": 0.4334714710712433,
+      "val_loss": 0.42389023303985596
+    },
+    {
+      "epoch": 25,
+      "loss": 0.43195396661758423,
+      "val_loss": 0.4246858060359955
+    },
+    {
+      "epoch": 26,
+      "loss": 0.4331340789794922,
+      "val_loss": 0.4233318865299225
+    },
+    {
+      "epoch": 27,
+      "loss": 0.4318181574344635,
+      "val_loss": 0.42394256591796875
+    },
+    {
+      "epoch": 28,
+      "loss": 0.4320319890975952,
+      "val_loss": 0.42369306087493896
+    },
+    {
+      "epoch": 29,
+      "loss": 0.43198972940444946,
+      "val_loss": 0.4232466518878937
+    },
+    {
+      "epoch": 30,
+      "loss": 0.4312431216239929,
+      "val_loss": 0.42234572768211365
+    }
+  ],
+  "threshold": 0.5,
+  "seed": 42,
+  "keras_model_sha256": "015ae2c679da43e110abbb39ff82391aca8956b0a5f3410582e2671e4d511f02"
+}

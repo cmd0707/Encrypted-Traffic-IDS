@@ -1,0 +1,16 @@
+.ipynb_checkpoints/
+__pycache__/
+*.docx
+*.csv
+*.npz
+/eda_overview.png
+/feature_importance.png
+
+/data/*
+!/data/binary_baseline_results.json
+!/data/attention_bilstm_no_leakage/
+/data/attention_bilstm_no_leakage/*
+!/data/attention_bilstm_no_leakage/*.json
+!/data/bottleneck_diagnosis/
+/data/bottleneck_diagnosis/*
+!/data/bottleneck_diagnosis/summary.json

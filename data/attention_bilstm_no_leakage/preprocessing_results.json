@@ -1,0 +1,136 @@
+{
+  "python": "3.10.22",
+  "torch": "2.5.1+cu121",
+  "sklearn": "1.7.2",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "data_sha256": "fddcf2a9fe496ed5a2306df4586f7029e2d4150b0fe7ad70337d5d63e61c645f",
+  "data": {
+    "seed": 42,
+    "k": 30,
+    "outer_test_fraction": 0.2,
+    "validation_fraction_of_outer_train": 0.2,
+    "preprocessing_fit_partition": "fit_only_excluding_validation_and_test",
+    "all_counts": {
+      "Benign": 487223,
+      "Attack": 37528
+    },
+    "outer_train_counts": {
+      "Benign": 389778,
+      "Attack": 30022
+    },
+    "fit_counts": {
+      "Benign": 311822,
+      "Attack": 24018
+    },
+    "validation_counts": {
+      "Benign": 77956,
+      "Attack": 6004
+    },
+    "test_counts": {
+      "Benign": 97445,
+      "Attack": 7506
+    },
+    "preprocessing_fit_samples": 335840,
+    "selected_features": [
+      "responp",
+      "fwd_pkts_per_sec",
+      "bwd_pkts_per_sec",
+      "flow_pkts_per_sec",
+      "fwd_header_size_min",
+      "fwd_header_size_max",
+      "bwd_header_size_min",
+      "bwd_header_size_max",
+      "flow_FIN_flag_count",
+      "flow_SYN_flag_count",
+      "flow_RST_flag_count",
+      "fwd_pkts_payload.min",
+      "fwd_pkts_payload.max",
+      "fwd_pkts_payload.avg",
+      "fwd_pkts_payload.std",
+      "bwd_pkts_payload.min",
+      "bwd_pkts_payload.max",
+      "bwd_pkts_payload.avg",
+      "bwd_pkts_payload.std",
+      "flow_pkts_payload.min",
+      "flow_pkts_payload.max",
+      "flow_pkts_payload.avg",
+      "flow_pkts_payload.std",
+      "fwd_subflow_pkts",
+      "bwd_subflow_pkts",
+      "fwd_subflow_bytes",
+      "bwd_bulk_rate",
+      "fwd_init_window_size",
+      "bwd_init_window_size",
+      "fwd_last_window_size"
+    ],
+    "selected_f_scores": [
+      3406.598704790876,
+      2984.960852169038,
+      3356.621826406957,
+      3311.8536912200475,
+      5044.449312719804,
+      16663.79043556139,
+      28399.325043794834,
+      30326.514333357627,
+      17933.39176219833,
+      19548.697423661386,
+      19729.52432822245,
+      8818.408316075325,
+      24589.81567681019,
+      18469.2147701265,
+      27989.36921485947,
+      12274.136022248313,
+      7351.571540985736,
+      7645.802446478784,
+      13286.621887618387,
+      8818.861576296997,
+      7329.525166992114,
+      11122.857214104568,
+      12434.19831335472,
+      2359.7322648333893,
+      2834.276388017077,
+      2335.0990905314143,
+      21792.878761743763,
+      15622.000058487147,
+      37718.053130463006,
+      3939.374424945907
+    ],
+    "data_path": "D:\\code\\encrypted-traffic-malware-detection\\data\\ALLFLOWMETER_HIKARI2021.csv",
+    "raw_shape": [
+      555278,
+      88
+    ],
+    "raw_counts": {
+      "Benign": 517582,
+      "Attack": 37696
+    },
+    "cleaned_shape": [
+      524751,
+      83
+    ],
+    "duplicates_removed": 30527,
+    "dropped_columns": [
+      "Unnamed: 0.1",
+      "Unnamed: 0",
+      "uid",
+      "originh",
+      "responh"
+    ],
+    "raw_feature_count": 81
+  },
+  "training_config": {
+    "max_epochs": 20,
+    "batch_size": 1024,
+    "patience": 5,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "focal_gamma": 2.0,
+    "resampling": "none",
+    "threshold": 0.5
+  },
+  "preserved_mlp_sha256": {
+    "data\\binary_baseline_results.json": "1f452f53022d7fc3e8bfc80b0ef3d710ecd36166821c630c9bd815e02a39877f",
+    "models\\baseline_binary_mlp.pt": "be5a3c4da64049c0758392fc74015a21164c0a99a70e3bc035fe9e4c33cdf01d"
+  }
+}
