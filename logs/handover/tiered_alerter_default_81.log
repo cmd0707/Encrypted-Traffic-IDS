@@ -1,0 +1,15 @@
+STARTED_AT: 2026-12-29T16:48:11.343444+08:00
+FINISHED_AT: 2026-12-29T16:48:18.401729+08:00
+CWD: D:\code\encrypted-traffic-malware-detection
+COMMAND: 'D:\miniconda3\envs\ids_env\python.exe' -B -u -m src.tiered_alerter
+ENV: PYTHONDONTWRITEBYTECODE=1 PYTHONUTF8=1 PYTHONIOENCODING=utf-8
+NOTE: Verified existing default 81-feature summary. Expect refusal to overwrite; do not rerun training.
+--- STDOUT ---
+
+--- STDERR ---
+usage: tiered_alerter.py [-h] [--dimensions {81,79,76,70}] [--threads THREADS]
+                         [--strict | --no-strict]
+tiered_alerter.py: error: Tiered IDS summary already exists; it will not be overwritten.
+EXIT_CODE: 2
+EXPECTED_EXIT_CODE: 2
+EXPECTED_BEHAVIOR_VERIFIED: True

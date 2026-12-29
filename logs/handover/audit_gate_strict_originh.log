@@ -1,0 +1,59 @@
+STARTED_AT: 2026-12-29T16:47:54.383238+08:00
+FINISHED_AT: 2026-12-29T16:48:11.343444+08:00
+CWD: D:\code\encrypted-traffic-malware-detection
+COMMAND: 'D:\miniconda3\envs\ids_env\python.exe' -B -u -m src.audit_gate --strict --features originh
+ENV: PYTHONDONTWRITEBYTECODE=1 PYTHONUTF8=1 PYTHONIOENCODING=utf-8
+NOTE: Expected FAIL: injected originh is forbidden.
+--- STDOUT ---
+{
+  "status": "FAIL",
+  "checks": [
+    {
+      "name": "check1_feature_boundary",
+      "status": "FAIL",
+      "messages": [
+        "Forbidden leakage feature columns: originh"
+      ],
+      "evidence": {
+        "forbidden_feature_cols": [
+          "originh"
+        ],
+        "expensive_checks_skipped": true
+      }
+    },
+    {
+      "name": "check4_fingerprint_features",
+      "status": "PASS",
+      "messages": [],
+      "evidence": {
+        "drop_switches": {
+          "ports": false,
+          "window": false,
+          "header": false
+        },
+        "removed_feature_cols": [],
+        "remaining_fingerprint_cols": [],
+        "remaining_by_group": {
+          "ports": [],
+          "window": [],
+          "header": []
+        },
+        "all_proxies_removed": false
+      }
+    }
+  ],
+  "feature_cols": [
+    "originh"
+  ],
+  "removed_feature_cols": [],
+  "warnings": [],
+  "failures": [
+    "Forbidden leakage feature columns: originh"
+  ]
+}
+--- STDERR ---
+Audit gate FAIL: Forbidden leakage feature columns: originh
+Audit gate FAIL: features=1, warnings=0, failures=1; Forbidden leakage feature columns: originh
+EXIT_CODE: 2
+EXPECTED_EXIT_CODE: 2
+EXPECTED_BEHAVIOR_VERIFIED: True
